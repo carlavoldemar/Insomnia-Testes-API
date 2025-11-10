@@ -1,0 +1,181 @@
+type: collection.insomnia.rest/5.0
+name: QAZANDO
+meta:
+  id: wrk_c587a9b6ad234777acbd633f41758a6b
+  created: 1762811517240
+  modified: 1762814471833
+  description: ""
+collection:
+  - url: api.restful-api.dev/objects
+    name: GET - Listar Devices
+    meta:
+      id: req_fe9b485bbb38477d9f7148c075e6a483
+      created: 1762811517261
+      modified: 1762811688846
+      isPrivate: false
+      description: ""
+      sortKey: -1762811517261
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://api.restful-api.dev/objects/ff8081819782e69e019a6fd963da2a18
+    name: GET - Buscar um Device
+    meta:
+      id: req_d14a8fe34181497589c12a7b0d35065e
+      created: 1762812020083
+      modified: 1762813540177
+      isPrivate: false
+      description: ""
+      sortKey: -1762812020083
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://api.restful-api.dev/objects?id=3&id=5&id=10
+    name: GET - Buscar lista de Devices específicos
+    meta:
+      id: req_7e156357db004faca9979a9270c4b7c8
+      created: 1762812230003
+      modified: 1762812413510
+      isPrivate: false
+      description: ""
+      sortKey: -1762812230003
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: api.restful-api.dev/objects
+    name: POST - Cadastrar Device
+    meta:
+      id: req_354472aa4e43440fb14080f11152fd67
+      created: 1762812829125
+      modified: 1762813094220
+      isPrivate: false
+      description: ""
+      sortKey: -1762812829125
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {    
+            "name": "Apple MacBook Pro 10",
+        		"data": {
+        			"year": 2019,
+        			"price": 1849.99,
+        			"CPU model": "Intel Core i9",
+        			"Hard disk size": "1 TB"
+        		}
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: api.restful-api.dev/objects/ff8081819782e69e019a6fd963da2a18
+    name: PUT - Alterar Device
+    meta:
+      id: req_3a68f6c12c5148188a92dbac9b017c48
+      created: 1762813341087
+      modified: 1762813478945
+      isPrivate: false
+      description: ""
+      sortKey: -1762812529564
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {    
+            "name": "Apple MacBook Pro 16 - Teste PUT",
+        		"data": {
+        			"year": 2019,
+        			"price": 1849.99,
+        			"CPU model": "Intel Core i9",
+        			"Hard disk size": "1 TB",
+        			"color": "silver"
+        		}
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: api.restful-api.dev/objects/ff8081819782e69e019a6fd963da2a18
+    name: DELETE - Excluir Device
+    meta:
+      id: req_fad77b0d744a40579e3f6aee8e6b5d37
+      created: 1762813587097
+      modified: 1762813705004
+      isPrivate: false
+      description: ""
+      sortKey: -1762812379783.5
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.2
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_ef2ee48d7cceef38fec7b10a594cc51f3a553df8
+    created: 1762811517249
+    modified: 1762811517249
+environments:
+  name: Base Environment
+  meta:
+    id: env_ef2ee48d7cceef38fec7b10a594cc51f3a553df8
+    created: 1762811517246
+    modified: 1762811517246
+    isPrivate: false
